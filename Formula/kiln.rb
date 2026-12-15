@@ -1,27 +1,27 @@
 class Kiln < Formula
   desc "Bakes Overture releases into PMTiles of Tessera tiles"
   homepage "https://github.com/moyilmaz6/mosaic"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.3.0/kiln-0.3.0-aarch64-apple-darwin"
-      sha256 "c3896422488b346ea9f5f5aaa2c1eae4111605b54f721bbaa40bae535839b37c"
+      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.4.0/kiln-0.4.0-aarch64-apple-darwin"
+      sha256 "45bff724ae4d0efff7c5345d1b9ab5c249c2c0429649dc74665030e17296c101"
     end
     on_intel do
-      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.3.0/kiln-0.3.0-x86_64-apple-darwin"
-      sha256 "c798cce81560be9ed3e22e309c12f082c9a1a5a56cadf09ecd234499c9d4ae18"
+      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.4.0/kiln-0.4.0-x86_64-apple-darwin"
+      sha256 "9415a9a9c58d250ed71f73e4f57f0a6302765b7c77260695b181962c74290247"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.3.0/kiln-0.3.0-aarch64-unknown-linux-gnu"
-      sha256 "38fa59b6549423032b88171e20438f1b311619d76ef11b975199352b8cb41ec9"
+      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.4.0/kiln-0.4.0-aarch64-unknown-linux-gnu"
+      sha256 "6eb01bd69307a9e60af7028c1a6bf22857fcdea4b87f5b3a0b1494289858a3db"
     end
     on_intel do
-      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.3.0/kiln-0.3.0-x86_64-unknown-linux-gnu"
-      sha256 "0eddc05fcbb74f8a712dc2abf9a7b0f58b380d938e8465194b2c94180296a447"
+      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.4.0/kiln-0.4.0-x86_64-unknown-linux-gnu"
+      sha256 "a53d0e07c965b8697e075c7c5d8650f1ea0e91db9e0c56740278dd8626a7ce3f"
     end
   end
 
