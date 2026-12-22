@@ -1,27 +1,27 @@
 class Mosaic < Formula
   desc "Checks a Mosaic look and renders map views from Tessera tiles"
   homepage "https://github.com/moyilmaz6/mosaic"
-  version "0.9.0"
+  version "0.10.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.9.0/mosaic-0.9.0-aarch64-apple-darwin"
-      sha256 "57b33c80229b9f9c366ae3485f9d7d2450c62590a231356eebfbabd8fdb241f8"
+      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.10.0/mosaic-0.10.0-aarch64-apple-darwin"
+      sha256 "d76eb1b91d43d2eca4ef052b7fab81e26761f8243985e1042fc0c76141976ae8"
     end
     on_intel do
-      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.9.0/mosaic-0.9.0-x86_64-apple-darwin"
-      sha256 "b5e05b764a41c0d2f50f339d00dfb199fcd460ece29e716662ebf44d7b270c3d"
+      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.10.0/mosaic-0.10.0-x86_64-apple-darwin"
+      sha256 "16ea0ec5cec1465ffb4596384721935d12a8d7b2fede42bd92b5a4a07775671c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.9.0/mosaic-0.9.0-aarch64-unknown-linux-gnu"
-      sha256 "f039b2180892a32201c236b1198f12fe9add8d69228b839205bff98c5260c969"
+      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.10.0/mosaic-0.10.0-aarch64-unknown-linux-gnu"
+      sha256 "b484e9e254758961e87295e0d1248159a97bac20cdfae326f24dc8fbb509567f"
     end
     on_intel do
-      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.9.0/mosaic-0.9.0-x86_64-unknown-linux-gnu"
-      sha256 "d513e6516bb828b1d017c0953d1197c549f1754bf1a874d8edfdf7fb6d104709"
+      url "https://github.com/moyilmaz6/mosaic/releases/download/v0.10.0/mosaic-0.10.0-x86_64-unknown-linux-gnu"
+      sha256 "596d4c1a25ec81f9b90cc98dd9833709d6d6f1afaa8f4ffeb1972bb32aeb7cdf"
     end
   end
 
